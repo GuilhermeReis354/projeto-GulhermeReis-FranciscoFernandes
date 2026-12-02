@@ -12,6 +12,7 @@ function App() {
   const [erroAcao, setErroAcao] = useState(null)
   const [pesquisa, setPesquisa] = useState('')
   const [plataforma, setPlataforma] = useState('Todas')
+  const [ordem, setOrdem] = useState('original')
 
   useEffect(() => {
     fetch(API_URL)
@@ -64,6 +65,12 @@ function App() {
     return correspondeNome && correspondePlataforma
   })
 
+  const jogosOrdenados = [...jogosFiltrados].sort((a, b) => {
+    if (ordem === 'nome') return a.name.localeCompare(b.name, 'pt-PT')
+    if (ordem === 'horas') return b.hours - a.hours
+    return a.id - b.id
+  })
+
   return (
     <main>
       <h1>Os nossos videojogos</h1>
@@ -93,6 +100,14 @@ function App() {
                 {PLATAFORMAS.map((opcao) => <option key={opcao} value={opcao}>{opcao}</option>)}
               </select>
             </label>
+            <label>
+              Ordenar por
+              <select value={ordem} onChange={(evento) => setOrdem(evento.target.value)}>
+                <option value="original">Ordem de entrada</option>
+                <option value="nome">Nome (A-Z)</option>
+                <option value="horas">Mais horas primeiro</option>
+              </select>
+            </label>
           </section>
 
           {erroAcao && <p className="aviso erro" role="alert">{erroAcao}</p>}
@@ -100,7 +115,7 @@ function App() {
 
           {jogosFiltrados.length > 0 ? (
             <ul className="lista">
-              {jogosFiltrados.map((jogo) => (
+              {jogosOrdenados.map((jogo) => (
                 <Item key={jogo.id} jogo={jogo} onApagar={apagarJogo} />
               ))}
             </ul>
