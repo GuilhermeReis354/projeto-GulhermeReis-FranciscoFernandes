@@ -3,5 +3,20 @@
   { "id": 2, "name": "God of War", "platform": "PlayStation", "hours": 35 },
   { "id": 3, "name": "Halo Infinite", "platform": "Xbox", "hours": 25 },
   { "id": 4, "name": "Zelda: Breath of the Wild", "platform": "Switch", "hours": 90 },
-  { "id": 5, "name": "Hades", "platform": "PC", "hours": 60 }
+  { "id": 5, "name": "Hades", "platform": "PC", "hours": 60 },
+  { "id": 6, "name": "Stardew Valley", "platform": "Switch", "hours": 75 },
+  { "id": 7, "name": "Minecraft", "platform": "PC", "hours": 120 },
+  { "id": 8, "name": "The Witcher 3", "platform": "PlayStation", "hours": 55 },
+  { "id": 9, "name": "Forza Horizon 5", "platform": "Xbox", "hours": 42 },
+  { "id": 10, "name": "Super Mario Odyssey", "platform": "Switch", "hours": 30 },
+  { "id": 11, "name": "Portal 2", "platform": "PC", "hours": 18 },
+  { "id": 12, "name": "Elden Ring", "platform": "PlayStation", "hours": 80 },
+  { "id": 13, "name": "Hollow Knight", "platform": "PC", "hours": 45 },
+  { "id": 14, "name": "Mario Kart 8 Deluxe", "platform": "Switch", "hours": 65 },
+  { "id": 15, "name": "Sea of Thieves", "platform": "Xbox", "hours": 28 },
+  { "id": 16, "name": "Undertale", "platform": "PC", "hours": 12 },
+  { "id": 17, "name": "Marvel's Spider-Man 2", "platform": "PlayStation", "hours": 22 },
+  { "id": 18, "name": "Ori and the Will of the Wisps", "platform": "Xbox", "hours": 16 },
+  { "id": 19, "name": "Animal Crossing: New Horizons", "platform": "Switch", "hours": 110 },
+  { "id": 20, "name": "Red Dead Redemption 2", "platform": "PlayStation", "hours": 95 }
 ]
