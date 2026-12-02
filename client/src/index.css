@@ -10,9 +10,9 @@ body {
 }
 
 main {
-  max-width: 640px;
+  max-width: 760px;
   margin: 0 auto;
-  padding: 24px 16px;
+  padding: 32px 20px;
 }
 
 h1 {
@@ -35,6 +35,85 @@ h1 {
   padding: 0;
 }
 
+.formulario,
+.explorar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+  padding: 18px;
+  border: 1px solid #d9dde2;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.formulario h2 {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.formulario label,
+.explorar label {
+  display: grid;
+  gap: 6px;
+  color: #46505a;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.formulario input,
+.formulario select,
+.explorar input,
+.explorar select {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid #aeb7c0;
+  border-radius: 4px;
+  background: #fff;
+  color: #222;
+  font: inherit;
+}
+
+.formulario button,
+.botao-apagar {
+  min-height: 40px;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 4px;
+  background: #176b58;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.formulario button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.formulario-erro {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.explorar {
+  margin-bottom: 12px;
+  padding: 14px 18px;
+  border: 0;
+  border-bottom: 1px solid #d9dde2;
+  border-radius: 0;
+  background: transparent;
+}
+
+.contagem {
+  margin: 0 0 12px;
+  color: #59636d;
+  font-size: 0.9rem;
+}
+
 .item {
   display: flex;
   justify-content: space-between;
@@ -46,7 +125,40 @@ h1 {
   background: #fff;
 }
 
+.info-jogo {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
 .detalhes {
   color: #666;
   font-size: 0.9em;
+}
+
+.botao-apagar {
+  flex: 0 0 auto;
+  background: #a9362e;
+}
+
+.formulario button:hover,
+.botao-apagar:hover {
+  filter: brightness(0.9);
+}
+
+@media (max-width: 560px) {
+  main {
+    padding: 24px 14px;
+  }
+
+  .formulario,
+  .explorar {
+    grid-template-columns: 1fr;
+    padding: 14px;
+  }
+
+  .item {
+    align-items: flex-start;
+    padding: 12px;
+  }
 }
