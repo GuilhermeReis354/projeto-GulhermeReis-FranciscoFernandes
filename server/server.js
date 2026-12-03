@@ -27,9 +27,8 @@ app.get("/api/jogos", (req, res) => {
 app.post("/api/jogos", (req, res) => {
   const { name, platform, hours } = req.body;
   const nome = typeof name === "string" ? name.trim() : "";
-  const horas = Number(hours);
 
-  if (!nome || !PLATAFORMAS.includes(platform) || !Number.isFinite(horas) || horas < 0) {
+  if (!nome || !PLATAFORMAS.includes(platform) || typeof hours !== "number" || !Number.isFinite(hours) || hours < 0) {
     return res.status(400).json({ error: "Dados do jogo inválidos." });
   }
 
@@ -37,7 +36,7 @@ app.post("/api/jogos", (req, res) => {
     id: jogos.reduce((maiorId, item) => Math.max(maiorId, item.id), 0) + 1,
     name: nome,
     platform,
-    hours: horas,
+    hours,
   };
 
   jogos.push(jogo);
