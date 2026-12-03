@@ -116,7 +116,7 @@ function App() {
           {jogosFiltrados.length > 0 ? (
             <ul className="lista">
               {jogosOrdenados.map((jogo) => (
-                <Item key={jogo.id} jogo={jogo} onApagar={apagarJogo} />
+                <Item key={jogo.id} jogo={jogo} onDelete={apagarJogo} />
               ))}
             </ul>
           ) : (

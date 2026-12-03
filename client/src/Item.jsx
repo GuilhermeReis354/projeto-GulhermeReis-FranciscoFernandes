@@ -1,4 +1,4 @@
-function Item({ jogo, onApagar }) {
+function Item({ jogo, onDelete }) {
   return (
     <li className="item">
       <div className="info-jogo">
@@ -7,7 +7,7 @@ function Item({ jogo, onApagar }) {
           {jogo.platform} · {jogo.hours} horas
         </span>
       </div>
-      <button className="botao-apagar" type="button" onClick={() => onApagar(jogo.id)}>
+      <button className="botao-apagar" type="button" onClick={() => onDelete(jogo.id)}>
         Apagar
       </button>
     </li>
